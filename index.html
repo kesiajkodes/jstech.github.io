@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JSTech - Download Installers</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .container {
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            max-width: 1000px;
+            width: 100%;
+            padding: 60px 40px;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .logo {
+            font-size: 48px;
+            font-weight: bold;
+            color: #667eea;
+            margin-bottom: 10px;
+            font-family: 'Courier New', monospace;
+        }
+
+        .tagline {
+            color: #666;
+            font-size: 16px;
+            margin-top: 10px;
+        }
+
+        .divider {
+            height: 3px;
+            background: linear-gradient(90deg, #667eea, #764ba2);
+            margin: 30px 0;
+            border-radius: 2px;
+        }
+
+        .programs-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+
+        .program-card {
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            border-radius: 15px;
+            padding: 30px 20px;
+            text-align: center;
+            transition: all 0.3s ease;
+            border: 2px solid transparent;
+            cursor: pointer;
+        }
+
+        .program-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(102, 126, 234, 0.2);
+            border-color: #667eea;
+        }
+
+        .program-icon {
+            font-size: 48px;
+            margin-bottom: 15px;
+        }
+
+        .program-name {
+            font-size: 20px;
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 8px;
+            font-family: 'Courier New', monospace;
+        }
+
+        .program-desc {
+            color: #666;
+            font-size: 13px;
+            margin-bottom: 20px;
+            min-height: 30px;
+        }
+
+        .download-btn {
+            display: inline-block;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 10px 25px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+            font-size: 14px;
+        }
+
+        .download-btn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 8px 25px rgba(102, 126, 234, 0.4);
+        }
+
+        .footer {
+            text-align: center;
+            color: #999;
+            font-size: 13px;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #eee;
+        }
+
+        .footer a {
+            color: #667eea;
+            text-decoration: none;
+        }
+
+        .footer a:hover {
+            text-decoration: underline;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 30px 20px;
+            }
+
+            .logo {
+                font-size: 36px;
+            }
+
+            .programs-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="logo">jstech</div>
+            <p class="tagline">Download installers for JSTech programs</p>
+            <div class="divider"></div>
+        </div>
+
+        <div class="programs-grid">
+            <div class="program-card">
+                <div class="program-icon">🔐</div>
+                <div class="program-name">jlock</div>
+                <div class="program-desc">File encryption and security utility</div>
+                <a href="#jlock" class="download-btn">Download</a>
+            </div>
+
+            <div class="program-card">
+                <div class="program-icon">📸</div>
+                <div class="program-name">jshot</div>
+                <div class="program-desc">Screenshot and screen capture tool</div>
+                <a href="#jshot" class="download-btn">Download</a>
+            </div>
+
+            <div class="program-card">
+                <div class="program-icon">👁️</div>
+                <div class="program-name">jview</div>
+                <div class="program-desc">Image and document viewer</div>
+                <a href="#jview" class="download-btn">Download</a>
+            </div>
+
+            <div class="program-card">
+                <div class="program-icon">📦</div>
+                <div class="program-name">jshrink</div>
+                <div class="program-desc">File compression and optimization</div>
+                <a href="#jshrink" class="download-btn">Download</a>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>&copy; 2026 JSTech. All rights reserved.</p>
+            <p>Made with ❤️ by <a href="https://github.com/kesiajkodes" target="_blank">kesiajkodes</a></p>
+        </div>
+    </div>
+</body>
+</html>
